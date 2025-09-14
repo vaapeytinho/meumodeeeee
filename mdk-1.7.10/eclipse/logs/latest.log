@@ -1,0 +1,23 @@
+[17:31:40] [main/INFO]: Setting user: Player421
+[17:31:40] [Client thread/INFO]: LWJGL Version: 2.9.1
+[17:31:45] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge
+[17:31:46] [Sound Library Loader/INFO]: Sound engine started
+[17:31:46] [Client thread/INFO]: Created: 16x16 textures/blocks-atlas
+[17:31:46] [Client thread/INFO]: Created: 16x16 textures/items-atlas
+[17:31:46] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge
+[17:31:47] [Client thread/INFO]: Created: 512x256 textures/blocks-atlas
+[17:31:47] [Client thread/INFO]: Created: 256x256 textures/items-atlas
+[17:31:48] [Sound Library Loader/INFO]: Sound engine started
+[17:31:50] [Server thread/INFO]: Starting integrated minecraft server version 1.7.10
+[17:31:50] [Server thread/INFO]: Generating keypair
+[17:31:50] [Server thread/INFO]: Preparing start region for level 0
+[17:31:51] [Server thread/INFO]: Changing view distance to 12, from 10
+[17:31:51] [Server thread/INFO]: Player421[local:E:0908f296] logged in with entity id 221 at (1677.6982866736362, 4.0, -891.5126697610385)
+[17:31:51] [Server thread/INFO]: Player421 joined the game
+[17:32:06] [Client thread/INFO]: Stopping!
+[17:32:06] [Server thread/INFO]: Stopping server
+[17:32:06] [Server thread/INFO]: Saving players
+[17:32:06] [Server thread/INFO]: Saving worlds
+[17:32:06] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
+[17:32:06] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
+[17:32:06] [Server thread/INFO]: Saving chunks for level 'New World'/The End
